@@ -1,0 +1,1 @@
+1. Abra o menu iniciar apertando WIN+S

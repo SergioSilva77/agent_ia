@@ -1,0 +1,7 @@
+processos:
+  - nome: "exemplo_login"
+    descricao: "Exemplo didático de login no sistema"
+    passos:
+      - nome: "01_login_inicial"
+        pasta: "exemplo_login"
+        arquivo: "01_login_inicial"

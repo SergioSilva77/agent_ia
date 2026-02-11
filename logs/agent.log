@@ -1,0 +1,839 @@
+2026-02-09 22:18:42,846 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:18:42,851 - agent.gemini_brain - INFO - Cérebro inicializado com modelo: gemini-1.5-pro-002
+2026-02-09 22:18:42,853 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:18:42,854 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: Abra o menu iniciar e digite calculadora
+2026-02-09 22:18:43,068 - agent.gemini_brain - ERROR - Erro na instrução livre: 'object'
+2026-02-09 22:18:43,068 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-09 22:22:20,287 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:22:20,291 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-1.5-pro-002
+2026-02-09 22:22:20,291 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:22:20,291 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: Abra o menu iniciar e digite calculadora
+2026-02-09 22:22:21,965 - agent.gemini_brain - ERROR - Erro na instrução livre: 404 Publisher Model `projects/gen-lang-client-0426566045/locations/us-central1/publishers/google/models/gemini-1.5-pro-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2026-02-09 22:22:22,046 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-09 22:22:22,046 - core.orchestrator - INFO - Conclusao: Erro: 404 Publisher Model `projects/gen-lang-client-0426566045/locations/us-central1/publishers/google/models/gemini-1.5-pro-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2026-02-09 22:23:33,516 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:23:33,520 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-1.5-pro-001
+2026-02-09 22:23:33,520 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:23:33,520 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: Abra o menu iniciar e digite calculadora
+2026-02-09 22:23:35,098 - agent.gemini_brain - ERROR - Erro na instrução livre: 404 Publisher Model `projects/gen-lang-client-0426566045/locations/us-central1/publishers/google/models/gemini-1.5-pro-001` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2026-02-09 22:23:35,104 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-09 22:23:35,105 - core.orchestrator - INFO - Conclusao: Erro: 404 Publisher Model `projects/gen-lang-client-0426566045/locations/us-central1/publishers/google/models/gemini-1.5-pro-001` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2026-02-09 22:28:01,761 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:28:01,764 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:28:01,764 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:28:01,764 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: Abra o menu iniciar e digite calculadora
+2026-02-09 22:28:11,799 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 22:28:35,493 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:28:35,497 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:28:35,497 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:28:35,498 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: Abra o menu iniciar e digite calculadora e some 1 mais 3
+2026-02-09 22:28:44,882 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 22:29:09,011 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:29:09,015 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:29:09,015 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:29:09,016 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: Abra o menu iniciar e digite calculadora e some 1 + 3
+2026-02-09 22:29:18,260 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 22:29:38,708 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:29:38,712 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:29:38,712 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:29:38,713 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: Abra o menu iniciar e digite calculadora e some 1 + 3
+2026-02-09 22:29:47,660 - core.orchestrator - INFO - Conclusao: Eu preciso executar o comando "Abra o menu iniciar e digite calculadora e some 1 + 3". No entanto, o sistema parece estar com problemas, pois não reconhece o comando. Vou tentar digitar o texto no terminal.
+2026-02-09 22:30:14,551 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:30:14,554 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:30:14,554 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:30:14,554 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: Abra o menu iniciar e digite calculadora
+2026-02-09 22:30:23,477 - core.orchestrator - INFO - Conclusao: O sistema não conseguiu executar o comando "Abra o menu iniciar e digite calculadora" porque não reconheceu o comando. Vou tentar digitar o texto no terminal.
+2026-02-09 22:31:01,215 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:31:01,218 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:31:01,218 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:31:01,218 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: Abra o menu iniciar e digite calculadora
+2026-02-09 22:31:12,661 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 22:31:38,000 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:31:38,002 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:31:38,003 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:31:38,003 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: Abra o menu iniciar e digite calculadora e some um mais 9 na calculadora aberta
+2026-02-09 22:31:53,536 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 22:43:17,491 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:43:17,496 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:43:17,496 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:43:17,497 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: notas
+2026-02-09 22:43:22,301 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 22:43:37,527 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:43:37,530 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:43:37,531 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:43:37,531 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: notas
+2026-02-09 22:43:42,328 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 22:45:45,752 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:45:45,755 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:45:45,755 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:45:45,756 - core.orchestrator - INFO - >>> INICIANDO PROCESSO: notas
+2026-02-09 22:45:45,756 - core.orchestrator - INFO - --- Passo 1/3: 01_iniciar ---
+2026-02-09 22:45:49,151 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 100, 'x': 100})
+2026-02-09 22:45:50,912 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'not'})
+2026-02-09 22:45:52,069 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 200, 'x': 200})
+2026-02-09 22:45:54,831 - core.orchestrator - INFO - --- Passo 2/3: 02_formatar ---
+2026-02-09 22:45:56,847 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 100, 'x': 200})
+2026-02-09 22:45:59,620 - core.orchestrator - INFO - --- Passo 3/3: 03_quebra ---
+2026-02-09 22:46:01,904 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 200, 'x': 200})
+2026-02-09 22:46:03,675 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'hello world'})
+2026-02-09 22:46:06,244 - core.orchestrator - INFO - <<< PROCESSO notas CONCLUIDO
+2026-02-09 22:48:04,195 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:48:04,198 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:48:04,199 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:48:04,200 - core.orchestrator - INFO - >>> INICIANDO PROCESSO: notas
+2026-02-09 22:48:04,201 - core.orchestrator - INFO - --- Passo 1/4: 01_start ---
+2026-02-09 22:48:07,484 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 100, 'x': 100})
+2026-02-09 22:48:09,251 - core.orchestrator - INFO - Pensamento: A imagem de referência mostra o ícone do Windows na barra de tarefas. A imagem atual mostra a tela do prompt de comando do Windows. A tarefa é iniciar o processo 'notas', passo '01_start'. Para fazer isso, preciso clicar no ícone do Windows.
+2026-02-09 22:48:10,252 - core.orchestrator - INFO - --- Passo 2/4: 02_iniciar ---
+2026-02-09 22:48:14,223 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 100, 'x': 100})
+2026-02-09 22:48:15,990 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'not'})
+2026-02-09 22:48:17,146 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 1})
+2026-02-09 22:48:18,647 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 180, 'x': 200})
+2026-02-09 22:48:21,411 - core.orchestrator - INFO - --- Passo 3/4: 03_formatar ---
+2026-02-09 22:48:24,169 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 100, 'x': 200})
+2026-02-09 22:48:48,243 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:48:48,246 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:48:48,246 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:48:48,247 - core.orchestrator - INFO - >>> INICIANDO PROCESSO: notas
+2026-02-09 22:48:48,248 - core.orchestrator - INFO - --- Passo 1/4: 01_start ---
+2026-02-09 22:48:51,505 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 750, 'x': 50})
+2026-02-09 22:48:53,261 - core.orchestrator - INFO - Pensamento: A imagem de referência mostra o ícone do Windows na barra de tarefas. A imagem atual mostra a tela do prompt de comando do Windows. A tarefa é iniciar o processo "notas", passo "01_start". Para fazer isso, preciso clicar no ícone do Windows.
+2026-02-09 22:48:54,262 - core.orchestrator - INFO - --- Passo 2/4: 02_iniciar ---
+2026-02-09 22:48:56,798 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 100, 'x': 100})
+2026-02-09 22:48:58,566 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'not'})
+2026-02-09 22:48:59,722 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 1})
+2026-02-09 22:49:01,223 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 200, 'x': 200})
+2026-02-09 22:49:03,987 - core.orchestrator - INFO - --- Passo 3/4: 03_formatar ---
+2026-02-09 22:49:06,023 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 100, 'x': 200})
+2026-02-09 22:49:08,793 - core.orchestrator - INFO - --- Passo 4/4: 04_quebra ---
+2026-02-09 22:49:11,109 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 100, 'x': 180})
+2026-02-09 22:49:12,881 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'hello world'})
+2026-02-09 22:49:15,447 - core.orchestrator - INFO - <<< PROCESSO notas CONCLUIDO
+2026-02-09 22:51:03,182 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:51:03,187 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:51:03,187 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:51:03,188 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o menu iniciar
+2026-02-09 22:51:06,944 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['win']})
+2026-02-09 22:51:07,946 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 22:52:05,688 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:52:05,691 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:52:05,692 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:52:05,693 - core.orchestrator - INFO - >>> INICIANDO PROCESSO: notas
+2026-02-09 22:52:05,694 - core.orchestrator - INFO - --- Passo 1/4: 01_start ---
+2026-02-09 22:52:08,521 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['win', 's']})
+2026-02-09 22:52:10,525 - core.orchestrator - INFO - --- Passo 2/4: 02_iniciar ---
+2026-02-09 22:52:13,406 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 180, 'x': 182})
+2026-02-09 22:52:16,181 - core.orchestrator - INFO - --- Passo 3/4: 03_formatar ---
+2026-02-09 22:52:18,244 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 182, 'x': 180})
+2026-02-09 22:53:03,868 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:53:03,873 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:53:03,873 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:53:03,874 - core.orchestrator - INFO - >>> INICIANDO PROCESSO: notas
+2026-02-09 22:53:03,875 - core.orchestrator - INFO - --- Passo 1/4: 01_start ---
+2026-02-09 22:53:06,701 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['win', 's']})
+2026-02-09 22:53:08,705 - core.orchestrator - INFO - --- Passo 2/4: 02_iniciar ---
+2026-02-09 22:53:11,080 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'notas'})
+2026-02-09 22:53:12,340 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 1})
+2026-02-09 22:53:13,841 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 180, 'x': 182})
+2026-02-09 22:53:16,607 - core.orchestrator - INFO - --- Passo 3/4: 03_formatar ---
+2026-02-09 22:53:40,129 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:53:40,133 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:53:40,133 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:53:40,134 - core.orchestrator - INFO - >>> INICIANDO PROCESSO: notas
+2026-02-09 22:53:40,135 - core.orchestrator - INFO - --- Passo 1/4: 01_start ---
+2026-02-09 22:53:42,844 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['win', 's']})
+2026-02-09 22:53:44,848 - core.orchestrator - INFO - --- Passo 2/4: 02_iniciar ---
+2026-02-09 22:53:46,948 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'notas'})
+2026-02-09 22:53:48,210 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 182, 'x': 182})
+2026-02-09 22:53:50,974 - core.orchestrator - INFO - --- Passo 3/4: 03_formatar ---
+2026-02-09 22:53:53,083 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 182, 'x': 182})
+2026-02-09 22:59:40,486 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 22:59:40,489 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 22:59:40,490 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 22:59:40,491 - core.orchestrator - INFO - >>> INICIANDO PROCESSO: notas
+2026-02-09 22:59:40,492 - core.orchestrator - INFO - --- Passo 1/4: 01_start ---
+2026-02-09 22:59:43,509 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['win', 's']})
+2026-02-09 22:59:45,514 - core.orchestrator - INFO - --- Passo 2/4: 02_iniciar ---
+2026-02-09 22:59:47,821 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 182, 'x': 182})
+2026-02-09 22:59:50,584 - core.orchestrator - INFO - --- Passo 3/4: 03_formatar ---
+2026-02-09 22:59:53,010 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 182, 'x': 182})
+2026-02-09 22:59:55,772 - core.orchestrator - INFO - --- Passo 4/4: 04_quebra ---
+2026-02-09 22:59:58,136 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 182, 'x': 182})
+2026-02-09 22:59:59,893 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'hello world'})
+2026-02-09 23:00:53,849 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:00:53,854 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:00:53,854 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:00:53,855 - core.orchestrator - INFO - >>> INICIANDO PROCESSO: notas
+2026-02-09 23:00:53,855 - core.orchestrator - INFO - --- Passo 1/4: 01_start ---
+2026-02-09 23:00:56,917 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['win', 's']})
+2026-02-09 23:00:58,922 - core.orchestrator - INFO - --- Passo 2/4: 02_iniciar ---
+2026-02-09 23:01:01,301 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'notas'})
+2026-02-09 23:01:02,560 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 1})
+2026-02-09 23:01:04,061 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 182, 'x': 182})
+2026-02-09 23:01:06,827 - core.orchestrator - INFO - --- Passo 3/4: 03_formatar ---
+2026-02-09 23:01:08,962 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 182, 'x': 182})
+2026-02-09 23:01:11,731 - core.orchestrator - INFO - --- Passo 4/4: 04_quebra ---
+2026-02-09 23:01:13,815 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 182, 'x': 182})
+2026-02-09 23:01:15,568 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'hello world'})
+2026-02-09 23:01:18,133 - core.orchestrator - INFO - <<< PROCESSO notas CONCLUIDO
+2026-02-09 23:02:05,730 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:02:05,733 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:02:05,734 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:02:05,735 - core.orchestrator - INFO - >>> INICIANDO PROCESSO: notas
+2026-02-09 23:02:05,736 - core.orchestrator - INFO - --- Passo 1/4: 01_start ---
+2026-02-09 23:02:08,641 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['win', 's']})
+2026-02-09 23:02:10,646 - core.orchestrator - INFO - --- Passo 2/4: 02_iniciar ---
+2026-02-09 23:02:13,166 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'notas'})
+2026-02-09 23:02:14,426 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 1})
+2026-02-09 23:02:15,927 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:02:17,931 - core.orchestrator - INFO - --- Passo 3/4: 03_formatar ---
+2026-02-09 23:02:20,202 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 83, 'x': 299})
+2026-02-09 23:02:22,969 - core.orchestrator - INFO - --- Passo 4/4: 04_quebra ---
+2026-02-09 23:02:25,306 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 100, 'x': 200})
+2026-02-09 23:02:27,073 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 100, 'x': 250})
+2026-02-09 23:02:28,842 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 100, 'x': 250})
+2026-02-09 23:02:30,610 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'hello world'})
+2026-02-09 23:02:33,177 - core.orchestrator - INFO - <<< PROCESSO notas CONCLUIDO
+2026-02-09 23:07:10,274 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:07:10,278 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:07:10,279 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:07:10,280 - core.orchestrator - INFO - >>> INICIANDO PROCESSO: notas
+2026-02-09 23:07:10,280 - core.orchestrator - INFO - --- Passo 1/4: 01_start ---
+2026-02-09 23:07:13,062 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['win', 's']})
+2026-02-09 23:07:15,066 - core.orchestrator - INFO - --- Passo 2/4: 02_iniciar ---
+2026-02-09 23:07:17,424 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'notas'})
+2026-02-09 23:07:18,684 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 1})
+2026-02-09 23:07:20,185 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:07:22,189 - core.orchestrator - INFO - --- Passo 3/4: 03_formatar ---
+2026-02-09 23:07:41,416 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 70, 'x': 259})
+2026-02-09 23:07:44,190 - core.orchestrator - INFO - --- Passo 4/4: 04_quebra ---
+2026-02-09 23:07:47,804 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 70, 'x': 259})
+2026-02-09 23:07:49,561 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'hello world'})
+2026-02-09 23:07:52,129 - core.orchestrator - INFO - <<< PROCESSO notas CONCLUIDO
+2026-02-09 23:08:23,374 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:08:23,380 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:08:23,381 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:08:23,383 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o menu iniciar, digite calculadora e aperte enter e some um mais dois
+2026-02-09 23:08:27,173 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['win', 's']})
+2026-02-09 23:08:28,177 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'calculadora'})
+2026-02-09 23:08:29,746 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:08:30,749 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:08:54,113 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:08:54,116 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:08:54,116 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:08:54,118 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o menu iniciar, digite calculadora e aperte enter e some um mais dois na calculadora aberta
+2026-02-09 23:08:58,175 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['win', 's']})
+2026-02-09 23:08:59,179 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'calculadora'})
+2026-02-09 23:09:00,751 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:09:01,754 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:14:22,551 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:14:22,555 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:14:22,555 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:14:22,556 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: clique no menu arquivo do notas aberto
+2026-02-09 23:14:26,553 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 70, 'x': 70})
+2026-02-09 23:14:28,311 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:14:40,031 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:14:40,035 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:14:40,035 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:14:40,036 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: clique no menu arquivo do notas aberto
+2026-02-09 23:14:43,576 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 70, 'x': 70})
+2026-02-09 23:14:45,345 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:19:27,713 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:19:27,715 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:19:27,715 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:19:27,716 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: clique no menu arquivo do notas aberto
+2026-02-09 23:19:32,059 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 70, 'x': 70})
+2026-02-09 23:19:33,832 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:27:59,041 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:27:59,045 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:27:59,045 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:27:59,046 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: foque no programa notas aberto, clique no menu arquivo
+2026-02-09 23:28:03,045 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:28:20,387 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:28:20,390 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:28:20,390 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:28:20,392 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: foque no programa notas aberto, clique no menu arquivo
+2026-02-09 23:28:24,604 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:28:55,236 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:28:55,240 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:28:55,240 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:28:55,241 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o regedit
+2026-02-09 23:28:58,615 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'regedit'})
+2026-02-09 23:28:59,979 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:29:00,983 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:29:50,063 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:29:50,067 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:29:50,067 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:29:50,068 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o chrome
+2026-02-09 23:29:54,683 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'regedit'})
+2026-02-09 23:29:56,048 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:29:57,051 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:31:56,663 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:31:56,667 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:31:56,668 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:31:56,669 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o chrome
+2026-02-09 23:32:00,680 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'chrome'})
+2026-02-09 23:32:01,188 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:34:48,053 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:34:48,057 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:34:48,058 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:34:48,059 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o chrome
+2026-02-09 23:34:52,633 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'chrome'})
+2026-02-09 23:34:53,147 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:36:15,813 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:36:15,817 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:36:15,817 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:36:15,818 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o chrome
+2026-02-09 23:36:21,742 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'chrome'})
+2026-02-09 23:36:22,261 - core.orchestrator - ERROR - Tentativa 1 falhou. Acoes: [{'funcao': 'abrir_programa', 'parametros': {'nome_ou_caminho': 'chrome'}}]. Erros: [{'sucesso': False, 'erro': "Comando 'chrome' não encontrado no PATH. Tente o caminho completo ou outro nome."}]
+2026-02-09 23:36:28,763 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'})
+2026-02-09 23:36:29,271 - core.orchestrator - INFO - Sucesso na tentativa 2!
+2026-02-09 23:36:29,274 - core.orchestrator - INFO - Conclusao: O comando 'chrome' não foi encontrado. Tentei abrir o Chrome, mas falhou. Vou tentar novamente, mas desta vez usando o caminho completo ou outro nome.
+2026-02-09 23:36:57,945 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:36:57,948 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:36:57,949 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:36:57,950 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o chrome e digite eu sou um robo na barra de pesquisa
+2026-02-09 23:37:03,745 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'})
+2026-02-09 23:37:04,454 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'eu sou um robo na barra de pesquisa'})
+2026-02-09 23:37:07,261 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:37:08,264 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-09 23:37:08,264 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:38:49,285 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:38:49,289 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:38:49,289 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:38:49,290 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o vscode e crie um novo projeto
+2026-02-09 23:38:53,380 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'vscode'})
+2026-02-09 23:38:53,896 - core.orchestrator - ERROR - Tentativa 1 falhou. Acoes: [{'funcao': 'abrir_programa', 'parametros': {'nome_ou_caminho': 'vscode'}}]. Erros: [{'sucesso': False, 'erro': "Comando 'vscode' não encontrado no PATH. Tente o caminho completo ou outro nome."}]
+2026-02-09 23:38:58,057 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'C:\\Program Files\\Microsoft VS Code\\Code.exe'})
+2026-02-09 23:38:58,563 - core.orchestrator - INFO - Sucesso na tentativa 2!
+2026-02-09 23:38:58,563 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:39:38,147 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:39:38,151 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:39:38,151 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:39:38,152 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o cmd e digite python, e faça um print sorrindo com qualquer mensagem
+2026-02-09 23:39:43,624 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'cmd'})
+2026-02-09 23:39:44,135 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:39:46,636 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'python -c "print(\':)\'"'})
+2026-02-09 23:39:48,782 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:39:49,785 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-09 23:39:49,785 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:41:19,180 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:41:19,183 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:41:19,183 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:41:19,183 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o cmd no menu iniciar e digite python, e faça um print sorrindo com qualquer mensagem
+2026-02-09 23:41:23,415 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'cmd'})
+2026-02-09 23:41:23,924 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:41:26,424 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'python'})
+2026-02-09 23:41:27,733 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:41:28,735 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'print(":)")'})
+2026-02-09 23:41:30,318 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:41:31,321 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-09 23:41:31,321 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:44:08,607 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:44:08,609 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:44:08,609 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:44:08,610 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o cmd no menu iniciar e digite python, faça uma mensagem de amor pra mim
+2026-02-09 23:44:12,214 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'cmd'})
+2026-02-09 23:44:12,723 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:44:15,225 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'python'})
+2026-02-09 23:44:16,535 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:44:17,538 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'print("Eu te amo!")'})
+2026-02-09 23:44:19,534 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:44:20,537 - core.orchestrator - ERROR - Tentativa 1 falhou. Acoes: [{'funcao': 'abrir_programa', 'parametros': {'nome_ou_caminho': 'cmd'}}, {'funcao': 'esperar_segundos', 'parametros': {'segundos': 2}}, {'funcao': 'focar_janela', 'parametros': {'parte_titulo': 'cmd'}}, {'funcao': 'digitar_texto', 'parametros': {'texto': 'python'}}, {'funcao': 'pressionar_tecla', 'parametros': {'tecla': 'enter'}}, {'funcao': 'digitar_texto', 'parametros': {'texto': 'print("Eu te amo!")'}}, {'funcao': 'pressionar_tecla', 'parametros': {'tecla': 'enter'}}]. Erros: [{'sucesso': False, 'erro': "Janela contendo 'cmd' não encontrada."}]
+2026-02-09 23:44:25,345 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'cmd'})
+2026-02-09 23:44:25,850 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:44:28,352 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'python'})
+2026-02-09 23:44:29,664 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:44:30,668 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'print("Eu te amo!")'})
+2026-02-09 23:44:32,663 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:44:33,666 - core.orchestrator - ERROR - Tentativa 2 falhou. Acoes: [{'funcao': 'abrir_programa', 'parametros': {'nome_ou_caminho': 'cmd'}}, {'funcao': 'esperar_segundos', 'parametros': {'segundos': 2}}, {'funcao': 'focar_janela', 'parametros': {'parte_titulo': 'cmd'}}, {'funcao': 'digitar_texto', 'parametros': {'texto': 'python'}}, {'funcao': 'pressionar_tecla', 'parametros': {'tecla': 'enter'}}, {'funcao': 'digitar_texto', 'parametros': {'texto': 'print("Eu te amo!")'}}, {'funcao': 'pressionar_tecla', 'parametros': {'tecla': 'enter'}}]. Erros: [{'sucesso': False, 'erro': "Janela contendo 'cmd' não encontrada."}]
+2026-02-09 23:45:06,755 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:45:06,758 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:45:06,758 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:45:06,758 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o cmd e digite ipconfig
+2026-02-09 23:45:10,314 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'cmd'})
+2026-02-09 23:45:10,823 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:45:13,327 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'ipconfig'})
+2026-02-09 23:45:14,741 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:45:15,744 - core.orchestrator - ERROR - Tentativa 1 falhou. Acoes: [{'funcao': 'abrir_programa', 'parametros': {'nome_ou_caminho': 'cmd'}}, {'funcao': 'esperar_segundos', 'parametros': {'segundos': 2}}, {'funcao': 'focar_janela', 'parametros': {'parte_titulo': 'cmd'}}, {'funcao': 'digitar_texto', 'parametros': {'texto': 'ipconfig'}}, {'funcao': 'pressionar_tecla', 'parametros': {'tecla': 'enter'}}]. Erros: [{'sucesso': False, 'erro': "Janela contendo 'cmd' não encontrada."}]
+2026-02-09 23:46:57,758 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:46:57,760 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:46:57,761 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:46:57,761 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o cmd e digite ipconfig
+2026-02-09 23:47:01,521 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'cmd'})
+2026-02-09 23:47:02,029 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:47:04,532 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'ipconfig'})
+2026-02-09 23:47:05,947 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:47:06,950 - core.orchestrator - ERROR - Tentativa 1 falhou. Acoes: [{'funcao': 'abrir_programa', 'parametros': {'nome_ou_caminho': 'cmd'}}, {'funcao': 'esperar_segundos', 'parametros': {'segundos': 2}}, {'funcao': 'focar_janela', 'parametros': {'parte_titulo': 'cmd'}}, {'funcao': 'digitar_texto', 'parametros': {'texto': 'ipconfig'}}, {'funcao': 'pressionar_tecla', 'parametros': {'tecla': 'enter'}}]. Erros: [{'sucesso': False, 'erro': "Janela contendo 'cmd' não encontrada."}]
+2026-02-09 23:47:11,034 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'cmd'})
+2026-02-09 23:47:11,538 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:47:14,040 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'ipconfig'})
+2026-02-09 23:47:15,454 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:47:16,456 - core.orchestrator - ERROR - Tentativa 2 falhou. Acoes: [{'funcao': 'abrir_programa', 'parametros': {'nome_ou_caminho': 'cmd'}}, {'funcao': 'esperar_segundos', 'parametros': {'segundos': 2}}, {'funcao': 'focar_janela', 'parametros': {'parte_titulo': 'cmd'}}, {'funcao': 'digitar_texto', 'parametros': {'texto': 'ipconfig'}}, {'funcao': 'pressionar_tecla', 'parametros': {'tecla': 'enter'}}]. Erros: [{'sucesso': False, 'erro': "Janela contendo 'cmd' não encontrada."}]
+2026-02-09 23:47:21,384 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'cmd'})
+2026-02-09 23:47:21,888 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:47:24,390 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'ipconfig'})
+2026-02-09 23:47:25,804 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:47:26,807 - core.orchestrator - ERROR - Tentativa 3 falhou. Acoes: [{'funcao': 'abrir_programa', 'parametros': {'nome_ou_caminho': 'cmd'}}, {'funcao': 'esperar_segundos', 'parametros': {'segundos': 2}}, {'funcao': 'focar_janela', 'parametros': {'parte_titulo': 'Prompt de Comando'}}, {'funcao': 'digitar_texto', 'parametros': {'texto': 'ipconfig'}}, {'funcao': 'pressionar_tecla', 'parametros': {'tecla': 'enter'}}]. Erros: [{'sucesso': False, 'erro': "Janela contendo 'Prompt de Comando' não encontrada."}]
+2026-02-09 23:48:01,930 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:48:01,932 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:48:01,932 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:48:01,933 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: faça algo
+2026-02-09 23:48:05,167 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['ctrl', 'c']})
+2026-02-09 23:48:29,922 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:48:29,925 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:48:29,926 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:48:29,926 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: qual o tamanho do espaço do meu disco
+2026-02-09 23:48:33,984 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:48:36,485 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'wmic diskdrive get size,freespace'})
+2026-02-09 23:48:39,183 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:48:40,186 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-09 23:48:40,186 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:49:49,178 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:49:49,181 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:49:49,181 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:49:49,181 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: crie um texto.txt falando como vc me ama
+2026-02-09 23:49:53,819 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:49:56,321 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'exit'})
+2026-02-09 23:49:57,528 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:49:58,530 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'notepad'})
+2026-02-09 23:49:59,038 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:50:01,741 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'vc me ama'})
+2026-02-09 23:50:03,205 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['ctrl', 's']})
+2026-02-09 23:50:04,209 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 1})
+2026-02-09 23:50:05,711 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'texto.txt'})
+2026-02-09 23:50:07,177 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:50:08,179 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-09 23:50:08,179 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:50:41,410 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:50:41,413 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:50:41,413 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:50:41,413 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: crie um texto.txt falando como vc me ama com pelo menos 2 linhas
+2026-02-09 23:50:45,520 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:50:48,022 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'crie um texto.txt falando como vc me ama com pelo menos 2 linhas'})
+2026-02-09 23:50:52,318 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:50:53,321 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-09 23:50:53,321 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:51:20,868 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:51:20,870 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:51:20,871 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:51:20,871 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: crie um texto.txt falando como vc me ama com pelo menos 2 linhas
+2026-02-09 23:51:24,168 - core.orchestrator - INFO - Executando: executar_comando_shell({'comando': 'python main.py "crie um texto.txt falando como vc me ama com pelo menos 2 linhas"'})
+2026-02-09 23:51:27,076 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:51:27,078 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:51:27,078 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:51:28,032 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-09 23:51:28,032 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:51:56,916 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:51:56,919 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:51:56,919 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:51:56,919 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: crie um texto.txt falando como vc me ama com pelo menos 2 linhas
+2026-02-09 23:52:01,020 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:52:03,521 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'python main.py "crie um texto.txt falando como vc me ama com pelo menos 2 linhas"'})
+2026-02-09 23:52:08,703 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:52:09,705 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-09 23:52:09,705 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:52:13,145 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:52:13,148 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:52:13,148 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:52:13,148 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: crie um texto.txt falando como vc me ama com pelo menos 2 linhas
+2026-02-09 23:52:17,753 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'notepad'})
+2026-02-09 23:52:18,262 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:52:20,965 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'Eu te amo muito.\nVocê é a melhor pessoa do mundo.'})
+2026-02-09 23:52:24,494 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['ctrl', 's']})
+2026-02-09 23:52:25,499 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 1})
+2026-02-09 23:52:27,001 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'texto.txt'})
+2026-02-09 23:52:28,467 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:52:29,470 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-09 23:52:29,470 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:53:17,082 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:53:17,086 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:53:17,086 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:53:17,088 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o youtube, digite pregações pastor Arilton
+2026-02-09 23:53:21,702 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'notepad'})
+2026-02-09 23:53:22,211 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:53:24,914 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'Eu te amo muito.\nVocê é a melhor pessoa do mundo. '})
+2026-02-09 23:53:28,494 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['ctrl', 's']})
+2026-02-09 23:53:29,500 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 1})
+2026-02-09 23:53:31,001 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'texto.txt'})
+2026-02-09 23:53:32,466 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:53:33,470 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-09 23:53:33,470 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:53:54,014 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:53:54,016 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:53:54,017 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:53:54,017 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o youtube, digite pregações pastor Arilton
+2026-02-09 23:53:58,076 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'chrome'})
+2026-02-09 23:53:58,592 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 5})
+2026-02-09 23:54:04,335 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'youtube.com'})
+2026-02-09 23:54:05,903 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:54:06,906 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 5})
+2026-02-09 23:54:12,610 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'pregações pastor Arilton'})
+2026-02-09 23:54:14,850 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:54:15,853 - core.orchestrator - ERROR - Tentativa 1 falhou. Acoes: [{'funcao': 'abrir_programa', 'parametros': {'nome_ou_caminho': 'chrome'}}, {'funcao': 'esperar_segundos', 'parametros': {'segundos': 5}}, {'funcao': 'focar_janela', 'parametros': {'parte_titulo': 'Google Chrome'}}, {'funcao': 'digitar_texto', 'parametros': {'texto': 'youtube.com'}}, {'funcao': 'pressionar_tecla', 'parametros': {'tecla': 'enter'}}, {'funcao': 'esperar_segundos', 'parametros': {'segundos': 5}}, {'funcao': 'focar_janela', 'parametros': {'parte_titulo': 'YouTube'}}, {'funcao': 'digitar_texto', 'parametros': {'texto': 'pregações pastor Arilton'}}, {'funcao': 'pressionar_tecla', 'parametros': {'tecla': 'enter'}}]. Erros: [{'sucesso': False, 'erro': "Comando 'chrome' não encontrado no PATH. Tente o caminho completo ou outro nome."}]
+2026-02-09 23:54:19,950 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'chrome'})
+2026-02-09 23:54:20,467 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 5})
+2026-02-09 23:54:26,170 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'pregações pastor Arilton'})
+2026-02-09 23:54:28,409 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:54:29,412 - core.orchestrator - ERROR - Tentativa 2 falhou. Acoes: [{'funcao': 'abrir_programa', 'parametros': {'nome_ou_caminho': 'chrome'}}, {'funcao': 'esperar_segundos', 'parametros': {'segundos': 5}}, {'funcao': 'focar_janela', 'parametros': {'parte_titulo': 'YouTube'}}, {'funcao': 'digitar_texto', 'parametros': {'texto': 'pregações pastor Arilton'}}, {'funcao': 'pressionar_tecla', 'parametros': {'tecla': 'enter'}}]. Erros: [{'sucesso': False, 'erro': "Comando 'chrome' não encontrado no PATH. Tente o caminho completo ou outro nome."}]
+2026-02-09 23:54:33,434 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'chrome'})
+2026-02-09 23:54:33,951 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 5})
+2026-02-09 23:54:39,653 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'pregações pastor Arilton'})
+2026-02-09 23:54:41,889 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:54:42,893 - core.orchestrator - ERROR - Tentativa 3 falhou. Acoes: [{'funcao': 'abrir_programa', 'parametros': {'nome_ou_caminho': 'chrome'}}, {'funcao': 'esperar_segundos', 'parametros': {'segundos': 5}}, {'funcao': 'focar_janela', 'parametros': {'parte_titulo': 'YouTube'}}, {'funcao': 'digitar_texto', 'parametros': {'texto': 'pregações pastor Arilton'}}, {'funcao': 'pressionar_tecla', 'parametros': {'tecla': 'enter'}}]. Erros: [{'sucesso': False, 'erro': "Comando 'chrome' não encontrado no PATH. Tente o caminho completo ou outro nome."}]
+2026-02-09 23:55:37,974 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:55:37,977 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:55:37,977 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:55:37,978 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra no menu iniciar o cmd, digite ipconfig
+2026-02-09 23:55:41,598 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'cmd'})
+2026-02-09 23:55:42,107 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:55:44,811 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'ipconfig'})
+2026-02-09 23:55:46,221 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:55:47,223 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-09 23:55:47,223 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:56:07,406 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:56:07,408 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:56:07,409 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:56:07,409 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: verifique quantas pessoas estao conectadas no wifi
+2026-02-09 23:56:11,508 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'cmd'})
+2026-02-09 23:56:12,016 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:56:14,719 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'python main.py "verifique quantas pessoas estao conectadas no wifi"'})
+2026-02-09 23:56:19,175 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:56:20,178 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-09 23:56:20,178 - core.orchestrator - INFO - Conclusao: Ok. Para verificar as pessoas conectadas ao wifi, preciso executar o comando `python main.py "verifique quantas pessoas estao conectadas no wifi"` no terminal.
+
+Primeiro, vou abrir o terminal (cmd).
+2026-02-09 23:56:23,537 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:56:23,539 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:56:23,539 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:56:23,540 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: verifique quantas pessoas estao conectadas no wifi
+2026-02-09 23:56:27,367 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'cmd'})
+2026-02-09 23:56:27,875 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:56:30,581 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'python main.py "verifique quantas pessoas estao conectadas no wifi"'})
+2026-02-09 23:56:35,040 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:56:36,044 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-09 23:56:36,044 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:56:39,670 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:56:39,673 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:56:39,674 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:56:39,675 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: verifique quantas pessoas estao conectadas no wifi
+2026-02-09 23:56:43,112 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'cmd'})
+2026-02-09 23:56:43,621 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:56:46,324 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'python main.py "verifique quantas pessoas estao conectadas no wifi"'})
+2026-02-09 23:56:50,780 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:56:51,782 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-09 23:56:51,782 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:56:55,154 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:56:55,157 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:56:55,157 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:56:55,160 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: verifique quantas pessoas estao conectadas no wifi
+2026-02-09 23:56:59,089 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'cmd'})
+2026-02-09 23:56:59,598 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-09 23:57:02,300 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'python main.py "verifique quantas pessoas estao conectadas no wifi"'})
+2026-02-09 23:57:06,754 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-09 23:57:07,757 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-09 23:57:07,757 - core.orchestrator - INFO - Conclusao: 
+2026-02-09 23:57:11,172 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-09 23:57:11,175 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.0-flash-lite-001
+2026-02-09 23:57:11,175 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-09 23:57:11,176 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: verifique quantas pessoas estao conectadas no wifi
+2026-02-10 00:12:41,798 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:12:41,801 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-3.0-pro-preview
+2026-02-10 00:12:41,802 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:12:41,802 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: no menu iniciar, digite calculadora e some um mais um
+2026-02-10 00:12:43,453 - agent.gemini_brain - ERROR - Erro na instrução livre: 404 Publisher Model `projects/gen-lang-client-0426566045/locations/us-central1/publishers/google/models/gemini-3.0-pro-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2026-02-10 00:12:43,460 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-10 00:12:43,460 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 00:12:43,460 - core.orchestrator - INFO - Conclusao: Erro: 404 Publisher Model `projects/gen-lang-client-0426566045/locations/us-central1/publishers/google/models/gemini-3.0-pro-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2026-02-10 00:13:40,907 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:13:40,910 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-3-pro-preview
+2026-02-10 00:13:40,910 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:13:40,910 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: no menu iniciar, digite calculadora, some um mais um
+2026-02-10 00:13:42,407 - agent.gemini_brain - ERROR - Erro na instrução livre: 404 Publisher Model `projects/gen-lang-client-0426566045/locations/us-central1/publishers/google/models/gemini-3-pro-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2026-02-10 00:13:42,411 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-10 00:13:42,411 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 00:13:42,411 - core.orchestrator - INFO - Conclusao: Erro: 404 Publisher Model `projects/gen-lang-client-0426566045/locations/us-central1/publishers/google/models/gemini-3-pro-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2026-02-10 00:14:17,999 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:14:18,002 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-3-flash-preview
+2026-02-10 00:14:18,002 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:14:18,003 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: no menu iniciar, digite calculadora, some um mais um
+2026-02-10 00:14:19,491 - agent.gemini_brain - ERROR - Erro na instrução livre: 404 Publisher Model `projects/gen-lang-client-0426566045/locations/us-central1/publishers/google/models/gemini-3-flash-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2026-02-10 00:14:19,494 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-10 00:14:19,494 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 00:14:19,496 - core.orchestrator - INFO - Conclusao: Erro: 404 Publisher Model `projects/gen-lang-client-0426566045/locations/us-central1/publishers/google/models/gemini-3-flash-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2026-02-10 00:15:04,342 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:15:04,346 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 00:15:04,346 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:15:04,347 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: no menu iniciar, digite calculadora, some um mais um
+2026-02-10 00:15:09,102 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': 'win'})
+2026-02-10 00:15:10,108 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 00:15:10,108 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 00:15:28,786 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:15:28,788 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 00:15:28,788 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:15:28,789 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: no menu iniciar, digite calculadora, some um mais um
+2026-02-10 00:15:33,218 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': 'win'})
+2026-02-10 00:15:34,222 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 00:15:34,222 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 00:20:46,392 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:20:46,395 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 00:20:46,395 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:20:46,396 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: Crie um arquivo chamado teste.txt com o texto 'Ola Mundo' e depois abra ele no bloco de notas
+2026-02-10 00:20:52,938 - core.orchestrator - INFO - Executando: escrever_arquivo({'caminho_completo': 'teste.txt', 'conteudo': 'Ola Mundo'})
+2026-02-10 00:20:53,440 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 00:20:53,440 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 00:21:29,250 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:21:29,254 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 00:21:29,255 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:21:29,256 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: aperte alt+tab pra ver janelas abertas
+2026-02-10 00:21:32,849 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-10 00:21:32,849 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 00:21:32,850 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 00:21:55,635 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:21:55,638 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 00:21:55,638 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:21:55,639 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra um cmd novo
+2026-02-10 00:21:59,191 - core.orchestrator - INFO - Executando: autoit_run({'comando': 'cmd.exe'})
+2026-02-10 00:21:59,698 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 00:21:59,698 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 00:23:12,254 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:23:12,256 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 00:23:12,257 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:23:12,257 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra 3 notepads
+2026-02-10 00:23:15,644 - core.orchestrator - INFO - Executando: autoit_run({'comando': 'notepad.exe'})
+2026-02-10 00:23:16,147 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 00:23:16,147 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 00:23:40,493 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:23:40,496 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 00:23:40,496 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:23:40,497 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o notepad, clique em arquivo
+2026-02-10 00:23:44,867 - core.orchestrator - INFO - Executando: autoit_run({'comando': 'notepad.exe'})
+2026-02-10 00:23:45,370 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 00:23:45,370 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 00:24:40,383 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:24:40,386 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 00:24:40,386 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:24:40,387 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o notepad e clique no menu arquivo e salve
+2026-02-10 00:24:44,626 - core.orchestrator - INFO - Executando: autoit_run({'comando': 'notepad.exe'})
+2026-02-10 00:24:45,130 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 00:24:45,130 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 00:25:04,530 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:25:04,533 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 00:25:04,534 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:25:04,534 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: clique no menu iniciar do windows
+2026-02-10 00:25:08,516 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 1055, 'x': 25})
+2026-02-10 00:25:10,279 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 00:25:10,279 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 00:25:40,772 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:25:40,775 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 00:25:40,776 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:25:40,776 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: clique no relogio do windows
+2026-02-10 00:25:44,734 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 1055, 'x': 1890})
+2026-02-10 00:25:46,499 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 00:25:46,499 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 00:27:01,742 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:27:01,746 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 00:27:01,746 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:27:01,747 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: veja quanto espaço tenho disponivel no disco
+2026-02-10 00:27:06,182 - core.orchestrator - INFO - Executando: executar_comando_shell({'comando': 'python main.py "veja quanto espaço tenho disponivel no disco"'})
+2026-02-10 00:27:09,334 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:27:09,336 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 00:27:09,337 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:27:10,296 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 00:27:10,296 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 00:27:44,825 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 00:27:44,829 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 00:27:44,829 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 00:27:44,830 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: veja quanto espaço tenho disponivel no disco e salve no disco.txt
+2026-02-10 00:27:50,023 - core.orchestrator - INFO - Executando: executar_comando_shell({'comando': 'wmic logicaldisk get caption,freespace,size > disco.txt'})
+2026-02-10 00:27:50,806 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 00:27:50,806 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:20:22,181 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:20:22,181 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:20:22,181 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:20:22,181 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: clique no menu iniciar
+2026-02-10 09:20:28,279 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 1055, 'x': 25})
+2026-02-10 09:20:30,054 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:20:30,054 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:21:12,850 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:21:12,850 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:21:12,850 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:21:12,850 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o menu iniciar, e digite notas
+2026-02-10 09:21:17,115 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 1055, 'x': 25})
+2026-02-10 09:21:18,887 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:21:18,887 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:23:32,549 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:23:32,552 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:23:32,552 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:23:32,552 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abrir menu iniciar apertando win+s
+2026-02-10 09:23:36,988 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['win', 's']})
+2026-02-10 09:23:37,992 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:23:37,992 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:24:00,260 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:24:00,264 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:24:00,264 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:24:00,265 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abrir menu iniciar apertando win+s e digitar notas e apertar enter e escrever hello world
+2026-02-10 09:24:04,910 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['win', 's']})
+2026-02-10 09:24:05,915 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:24:05,915 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:24:37,841 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:24:37,846 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:24:37,846 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:24:37,847 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abrir menu iniciar apertando win+s e digite notas no menu iniciar aberto e apertar enter e escrever hello world
+2026-02-10 09:24:42,413 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['win', 's']})
+2026-02-10 09:24:43,418 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:24:43,418 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:25:02,086 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:25:02,090 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:25:02,091 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:25:02,093 - core.orchestrator - INFO - >>> INICIANDO PROCESSO: notas
+2026-02-10 09:25:02,094 - core.orchestrator - INFO - --- Passo 1/4: 01_start ---
+2026-02-10 09:25:05,748 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-10 09:25:06,749 - core.orchestrator - INFO - --- Passo 2/4: 02_iniciar ---
+2026-02-10 09:25:09,846 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-10 09:25:10,847 - core.orchestrator - INFO - --- Passo 3/4: 03_formatar ---
+2026-02-10 09:27:53,333 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:27:53,336 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:27:53,336 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:27:53,337 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abrir menu iniciar apertando win+s e digite notas no menu iniciar aberto e apertar enter e escrever hello world
+2026-02-10 09:28:00,388 - core.orchestrator - INFO - Executando: atalho_teclado({'teclas': ['win', 's']})
+2026-02-10 09:28:01,393 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:28:01,393 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:30:40,061 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:30:40,065 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:30:40,065 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:30:40,067 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abrir o bloco de notas e salve ele
+2026-02-10 09:30:45,576 - core.orchestrator - INFO - Executando: autoit_run({'comando': 'notepad.exe'})
+2026-02-10 09:30:46,080 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:30:46,080 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:31:26,215 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:31:26,218 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:31:26,219 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:31:26,220 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: crie um arquivo de texto e mostre o tamanho do disco e espaço livre de forma clara em um .txt
+2026-02-10 09:31:32,283 - core.orchestrator - INFO - Executando: executar_comando_shell({'comando': 'wmic logicaldisk get size,freespace,caption'})
+2026-02-10 09:31:32,897 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:31:32,897 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:31:46,683 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:31:46,687 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:31:46,687 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:31:46,688 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: crie um arquivo de texto e mostre o tamanho do disco e espaço livre de forma clara em um disco.txt
+2026-02-10 09:31:51,438 - core.orchestrator - INFO - Executando: executar_comando_shell({'comando': 'wmic logicaldisk get size, freespace, caption'})
+2026-02-10 09:31:52,029 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:31:52,029 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:32:18,630 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:32:18,633 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:32:18,634 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:32:18,636 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: crie um arquivo de texto e mostre o tamanho do disco e espaço livre de forma clara em um arquivo disco.txt
+2026-02-10 09:32:24,025 - core.orchestrator - INFO - Executando: executar_comando_shell({'comando': 'wmic logicaldisk get size, freespace, caption'})
+2026-02-10 09:32:24,619 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:32:24,619 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:32:41,063 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:32:41,067 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:32:41,067 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:32:41,069 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: crie um arquivo de texto disco.txt
+2026-02-10 09:32:45,888 - core.orchestrator - INFO - Executando: escrever_arquivo({'conteudo': '', 'caminho_completo': 'disco.txt'})
+2026-02-10 09:32:46,390 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:32:46,390 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:34:53,294 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:34:53,298 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:34:53,298 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:34:53,301 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o cmd e verifique o ip da minha maquina
+2026-02-10 09:34:58,472 - core.orchestrator - INFO - Executando: autoit_run({'comando': 'cmd.exe'})
+2026-02-10 09:34:58,979 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:34:58,979 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:38:17,619 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:38:17,622 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:38:17,622 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:38:17,623 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: usando esse diretorio C:\Users\Sérgio\Desktop\libs, use o flaui para listar janelas abertas
+2026-02-10 09:38:25,280 - core.orchestrator - INFO - Executando: listar_janelas({})
+2026-02-10 09:40:40,932 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:40:40,934 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:40:40,934 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:40:40,935 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o cmd e liste os arquivos do diretorio C:\Dev\agent_ia
+2026-02-10 09:40:48,621 - core.orchestrator - INFO - Executando: autoit_run({'comando': 'cmd.exe'})
+2026-02-10 09:40:49,129 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:40:49,129 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:49:50,133 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:49:50,135 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:49:50,136 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:49:50,136 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o cmd e liste os arquivos do diretorio C:\Dev\agent_ia
+2026-02-10 09:49:56,401 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'cmd.exe'})
+2026-02-10 09:49:56,910 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-10 09:49:59,613 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'cd C:\\Dev\\agent_ia'})
+2026-02-10 09:50:01,553 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-10 09:50:02,554 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'dir'})
+2026-02-10 09:50:03,710 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-10 09:50:04,712 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:50:04,712 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:50:36,134 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:50:36,137 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:50:36,137 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:50:36,137 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o cmd e liste os arquivos do diretorio C:\Dev\agent_ia
+2026-02-10 09:50:40,825 - core.orchestrator - INFO - Executando: abrir_programa({'nome_ou_caminho': 'cmd'})
+2026-02-10 09:50:41,335 - core.orchestrator - INFO - Executando: esperar_segundos({'segundos': 2})
+2026-02-10 09:50:43,838 - core.orchestrator - INFO - Executando: digitar_texto({'texto': 'dir C:\\Dev\\agent_ia'})
+2026-02-10 09:50:45,827 - core.orchestrator - INFO - Executando: pressionar_tecla({'tecla': 'enter'})
+2026-02-10 09:50:46,829 - core.orchestrator - ERROR - Tentativa 1 falhou. Acoes: [{'funcao': 'abrir_programa', 'parametros': {'nome_ou_caminho': 'cmd'}}, {'funcao': 'esperar_segundos', 'parametros': {'segundos': 2}}, {'funcao': 'focar_janela', 'parametros': {'parte_titulo': 'cmd'}}, {'funcao': 'digitar_texto', 'parametros': {'texto': 'dir C:\\Dev\\agent_ia'}}, {'funcao': 'pressionar_tecla', 'parametros': {'tecla': 'enter'}}]. Erros: [{'sucesso': False, 'erro': "Janela contendo 'cmd' não encontrada."}]
+2026-02-10 09:50:53,318 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-10 09:50:53,318 - core.orchestrator - INFO - Sucesso na tentativa 2!
+2026-02-10 09:50:53,319 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:51:17,291 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:51:17,295 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:51:17,295 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:51:17,296 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: verifique qual o meu ip
+2026-02-10 09:51:24,016 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:51:24,016 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:51:37,963 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:51:37,967 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:51:37,967 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:51:37,969 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o chrome e digite hello world
+2026-02-10 09:51:43,790 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-10 09:51:43,790 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:51:43,791 - core.orchestrator - INFO - Conclusao: 
+2026-02-10 09:53:52,992 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:53:52,998 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-1.5-pro-001
+2026-02-10 09:53:52,998 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:53:52,998 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o chrome e digite hello world
+2026-02-10 09:53:54,557 - agent.gemini_brain - ERROR - Erro na instrução livre: 404 Publisher Model `projects/gen-lang-client-0426566045/locations/us-central1/publishers/google/models/gemini-1.5-pro-001` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2026-02-10 09:53:54,559 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-10 09:53:54,559 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 09:53:54,559 - core.orchestrator - INFO - Conclusao: Erro: 404 Publisher Model `projects/gen-lang-client-0426566045/locations/us-central1/publishers/google/models/gemini-1.5-pro-001` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2026-02-10 09:57:13,403 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 09:57:13,410 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-flash
+2026-02-10 09:57:13,410 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 09:57:13,413 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: abra o cmd e liste os arquivos do diretorio C:\Dev\agent_ia
+2026-02-10 09:57:18,218 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-10 09:57:18,218 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 21:08:36,718 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 21:08:36,738 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-computer-use-preview-10-2025
+2026-02-10 21:08:36,738 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 21:08:36,738 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: clique no menu iniciar
+2026-02-10 21:08:38,436 - agent.gemini_brain - ERROR - Erro na instrução livre: 404 Publisher Model `projects/gen-lang-client-0426566045/locations/us-central1/publishers/google/models/gemini-2.5-computer-use-preview-10-2025` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2026-02-10 21:08:38,516 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-10 21:08:38,516 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 21:21:07,862 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 21:21:07,866 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-computer-use-preview-10-2025
+2026-02-10 21:21:07,866 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 21:21:07,866 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: clique no menu iniciar
+2026-02-10 21:21:09,459 - agent.gemini_brain - ERROR - Erro na instrução livre: 404 Publisher Model `projects/gen-lang-client-0426566045/locations/us-central1/publishers/google/models/gemini-2.5-computer-use-preview-10-2025` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2026-02-10 21:21:09,469 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-10 21:21:09,469 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 21:25:07,731 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 21:25:07,731 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-computer-use-preview-10-2025
+2026-02-10 21:25:07,731 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 21:25:07,731 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: clique no menu iniciar
+2026-02-10 21:25:09,258 - agent.gemini_brain - ERROR - Erro na instrução livre: 404 Publisher Model `projects/gen-lang-client-0426566045/locations/us-east5/publishers/google/models/gemini-2.5-computer-use-preview-10-2025` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2026-02-10 21:25:09,268 - core.orchestrator - INFO - Nenhuma ação física necessária neste passo.
+2026-02-10 21:25:09,268 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 21:25:22,772 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 21:25:22,778 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-computer-use-preview-10-2025
+2026-02-10 21:25:22,778 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 21:25:22,778 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: clique no menu iniciar
+2026-02-10 21:25:28,996 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 1053, 'x': 959})
+2026-02-10 21:25:30,770 - core.orchestrator - INFO - Sucesso na tentativa 1!
+2026-02-10 21:26:36,246 - core.orchestrator - INFO - Inicializando Orquestrador RPA...
+2026-02-10 21:26:36,256 - agent.gemini_brain - INFO - Cérebro inicializado com Vertex AI: gemini-2.5-computer-use-preview-10-2025
+2026-02-10 21:26:36,256 - core.orchestrator - INFO - Sistema pronto para operar.
+2026-02-10 21:26:36,256 - core.orchestrator - INFO - >>> INSTRUÇÃO LIVRE: clique no menu iniciar
+2026-02-10 21:26:42,343 - core.orchestrator - INFO - Executando: clicar_coordenada({'y': 1053, 'x': 959})
+2026-02-10 21:26:44,111 - core.orchestrator - INFO - Sucesso na tentativa 1!
